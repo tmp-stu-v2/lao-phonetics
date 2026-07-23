@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>老挝语音标学习</title>
+
+  <style>
+    :root {
+      --primary: #4F46E5;
+      --bg: #F3F4F6;
+      --surface: #FFFFFF;
+      --text: #1F2937;
+      --text-muted: #6B7280;
+      --border: #E5E7EB;
+      --hover-bg: #EEF2FF;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 1vh 2vw;
+      height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 0 0 1.5vh 0;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.5px;
+    }
+
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .section {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 12px 16px;
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .section h2 {
+      margin: 0 0 8px 0;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--primary);
+      border-bottom: 2px solid var(--hover-bg);
+      padding-bottom: 6px;
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+      z-index: 1;
+    }
+
+    .section h3 {
+      margin: 8px 0 6px 0;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    
+    .section h3:first-of-type {
+      margin-top: 4px;
+    }
+
+    .grid-compact {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .grid-item {
+      background: #F9FAFB;
+      border: 1px solid var(--border);
+      padding: 8px 0;
+      font-size: 16px;
+      text-align: center;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .grid-item:hover {
+      background: var(--hover-bg);
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+      box-shadow: 0 2px 4px rgba(79, 70, 229, 0.1);
+    }
+
+    .grid-item:active {
+      transform: translateY(0);
+    }
+
+    /* 优化滚动条样式 */
+    .section::-webkit-scrollbar {
+      width: 4px;
+    }
+    .section::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    audio { display: none; }
+  </style>
+</head>
+
+<body>
+
+<h1>老挝语音标学习</h1>
+
+<div class="main-layout">
+
+  <!-- ================= 元音 ================= -->
+  <div class="section">
+    <h2>元音</h2>
+
+    <h3>单元音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="a1">xະ</div>
+      <div class="grid-item" data-sound="a2">xາ</div>
+      <div class="grid-item" data-sound="i1">xິ</div>
+      <div class="grid-item" data-sound="i2">xີ</div>
+      <div class="grid-item" data-sound="u1">xຶ</div>
+      <div class="grid-item" data-sound="u2">xື</div>
+      <div class="grid-item" data-sound="o1">xຸ</div>
+      <div class="grid-item" data-sound="o2">xູ</div>
+      <div class="grid-item" data-sound="e1">ເxະ</div>
+      <div class="grid-item" data-sound="e2">ເx</div>
+      <div class="grid-item" data-sound="ae1">ແxະ</div>
+      <div class="grid-item" data-sound="ae2">ແx</div>
+      <div class="grid-item" data-sound="o3">ໂxະ</div>
+      <div class="grid-item" data-sound="o4">ໂx</div>
+      <div class="grid-item" data-sound="e3">ເxາະ</div>
+      <div class="grid-item" data-sound="o5">xໍ</div>
+      <div class="grid-item" data-sound="i3">ເxິ</div>
+      <div class="grid-item" data-sound="i4">ເxີ</div>
+    </div>
+
+    <h3>复合元音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="c1">ເxັຍ</div>
+      <div class="grid-item" data-sound="c2">ເxຍ</div>
+      <div class="grid-item" data-sound="c3">ເxຶອ</div>
+      <div class="grid-item" data-sound="c4">ເxືອ</div>
+      <div class="grid-item" data-sound="c5">xົວະ</div>
+      <div class="grid-item" data-sound="c6">xົວ</div>
+    </div>
+
+    <h3>特殊元音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="sp1">ໄx</div>
+      <div class="grid-item" data-sound="sp2">ໃx</div>
+      <div class="grid-item" data-sound="sp3">ເxົາ</div>
+      <div class="grid-item" data-sound="sp4">xາໍ</div>
+    </div>
+  </div>
+
+  <!-- ================= 辅音 ================= -->
+  <div class="section">
+    <h2>辅音</h2>
+
+    <h3>中辅音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="m1">ກ</div>
+      <div class="grid-item" data-sound="m2">ຈ</div>
+      <div class="grid-item" data-sound="m3">ດ</div>
+      <div class="grid-item" data-sound="m4">ຕ</div>
+      <div class="grid-item" data-sound="m5">ບ</div>
+      <div class="grid-item" data-sound="m6">ປ</div>
+      <div class="grid-item" data-sound="m7">ຢ</div>
+      <div class="grid-item" data-sound="m8">ອ</div>
+    </div>
+
+    <h3>低辅音 / 高辅音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="lh1">ຄ</div>
+      <div class="grid-item" data-sound="lh2">ຂ</div>
+      <div class="grid-item" data-sound="lh3">ຊ</div>
+      <div class="grid-item" data-sound="lh4">ສ</div>
+      <div class="grid-item" data-sound="lh5">ທ</div>
+      <div class="grid-item" data-sound="lh6">ຖ</div>
+      <div class="grid-item" data-sound="lh7">ພ</div>
+      <div class="grid-item" data-sound="lh8">ຜ</div>
+      <div class="grid-item" data-sound="lh9">ຟ</div>
+      <div class="grid-item" data-sound="lh10">ຝ</div>
+      <div class="grid-item" data-sound="lh11">ຮ</div>
+      <div class="grid-item" data-sound="lh12">ຫ</div>
+
+      <div class="grid-item" data-sound="lh21">ງ</div>
+      <div class="grid-item" data-sound="lh22">ຫງ</div>
+      <div class="grid-item" data-sound="lh23">ຍ</div>
+      <div class="grid-item" data-sound="lh24">ຫຍ</div>
+      <div class="grid-item" data-sound="lh25">ນ</div>
+      <div class="grid-item" data-sound="lh26">ຫນ</div>
+      <div class="grid-item" data-sound="lh27">ມ</div>
+      <div class="grid-item" data-sound="lh28">ຫມ</div>
+      <div class="grid-item" data-sound="lh29">ລ</div>
+      <div class="grid-item" data-sound="lh30">ຫລ</div>
+      <div class="grid-item" data-sound="lh31">ວ</div>
+      <div class="grid-item" data-sound="lh32">ຫວ</div>
+    </div>
+
+    <h3>复合辅音</h3>
+    <div class="grid-compact">
+      <div class="grid-item" data-sound="cc1">ກວ</div>
+      <div class="grid-item" data-sound="cc2">ຈວ</div>
+      <div class="grid-item" data-sound="cc3">ຕວ</div>
+      <div class="grid-item" data-sound="cc4">ອວ</div>
+      <div class="grid-item" data-sound="cc5">ຄສ</div>
+      <div class="grid-item" data-sound="cc6">ງວ</div>
+      <div class="grid-item" data-sound="cc7">ຊວ</div>
+      <div class="grid-item" data-sound="cc8">ທວ</div>
+      <div class="grid-item" data-sound="cc9">ລວ</div>
+      <div class="grid-item" data-sound="cc10">ຮວ</div>
+      <div class="grid-item" data-sound="cc11">ຂວ</div>
+      <div class="grid-item" data-sound="cc12">ສວ</div>
+      <div class="grid-item" data-sound="cc13">ຖວ</div>
+      <div class="grid-item" data-sound="cc14">ຜວ</div>
+    </div>
+  </div>
+
+</div>
+
+<audio id="soundPlayer"></audio>
+
+<script>
+  const sounds = {
+    a1:"sounds/a1.mp3",a2:"sounds/a2.mp3",i1:"sounds/i1.mp3",i2:"sounds/i2.mp3",
+    u1:"sounds/u1.mp3",u2:"sounds/u2.mp3",o1:"sounds/o1.mp3",o2:"sounds/o2.mp3",
+    e1:"sounds/e1.mp3",e2:"sounds/e2.mp3",ae1:"sounds/ae1.mp3",ae2:"sounds/ae2.mp3",
+    o3:"sounds/o3.mp3",o4:"sounds/o4.mp3",e3:"sounds/e3.mp3",o5:"sounds/o5.mp3",
+    i3:"sounds/i3.mp3",i4:"sounds/i4.mp3",
+    c1:"sounds/c1.mp3",c2:"sounds/c2.mp3",c3:"sounds/c3.mp3",c4:"sounds/c4.mp3",
+    c5:"sounds/c5.mp3",c6:"sounds/c6.mp3",
+    sp1:"sounds/sp1.mp3",sp2:"sounds/sp2.mp3",sp3:"sounds/sp3.mp3",sp4:"sounds/sp4.mp3",
+    m1:"sounds/m1.mp3",m2:"sounds/m2.mp3",m3:"sounds/m3.mp3",m4:"sounds/m4.mp3",
+    m5:"sounds/m5.mp3",m6:"sounds/m6.mp3",m7:"sounds/m7.mp3",m8:"sounds/m8.mp3",
+    lh1:"sounds/lh1.mp3",lh2:"sounds/lh2.mp3",lh3:"sounds/lh3.mp3",lh4:"sounds/lh4.mp3",
+    lh5:"sounds/lh5.mp3",lh6:"sounds/lh6.mp3",lh7:"sounds/lh7.mp3",lh8:"sounds/lh8.mp3",
+    lh9:"sounds/lh9.mp3",lh10:"sounds/lh10.mp3",lh11:"sounds/lh11.mp3",lh12:"sounds/lh12.mp3",
+    lh21:"sounds/lh21.mp3",lh22:"sounds/lh22.mp3",lh23:"sounds/lh23.mp3",lh24:"sounds/lh24.mp3",
+    lh25:"sounds/lh25.mp3",lh26:"sounds/lh26.mp3",lh27:"sounds/lh27.mp3",lh28:"sounds/lh28.mp3",
+    lh29:"sounds/lh29.mp3",lh30:"sounds/lh30.mp3",lh31:"sounds/lh31.mp3",lh32:"sounds/lh32.mp3",
+    cc1:"sounds/cc1.mp3",cc2:"sounds/cc2.mp3",cc3:"sounds/cc3.mp3",cc4:"sounds/cc4.mp3",
+    cc5:"sounds/cc5.mp3",cc6:"sounds/cc6.mp3",cc7:"sounds/cc7.mp3",cc8:"sounds/cc8.mp3",
+    cc9:"sounds/cc9.mp3",cc10:"sounds/cc10.mp3",cc11:"sounds/cc11.mp3",
+    cc12:"sounds/cc12.mp3",cc13:"sounds/cc13.mp3",cc14:"sounds/cc14.mp3"
+  };
+
+  const player=document.getElementById("soundPlayer");
+  document.querySelectorAll(".grid-item").forEach(i=>{
+    i.onclick=()=>{
+      const s=sounds[i.dataset.sound];
+      if(s){ player.src=s; player.play(); }
+    }
+  });
+</script>
+
+</body>
+</html>
